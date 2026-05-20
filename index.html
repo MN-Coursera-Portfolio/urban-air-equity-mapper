@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Air Equity Mapper</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Urban Air Equity Mapper</h1>
+        <p>Analyzing NO2 Exposure Disparities at the Census Block Level</p>
+    </header>
+
+    <main>
+        <div id="controls">
+            <label for="year-select">Select Year:</label>
+            <select id="year-select">
+                <option value="2000">2000</option>
+                <option value="2010">2010</option>
+            </select>
+
+            <label for="metric-select">Color Map By:</label>
+            <select id="metric-select">
+                <option value="no2">NO2 Concentration</option>
+                <option value="minority_ratio">Minority Population Ratio</option>
+            </select>
+            
+            <button id="calculate-disparity">Calculate Exposure Disparity</button>
+        </div>
+
+        <div id="visualization-container">
+            <div id="map"></div>
+            <div id="chart-container">
+                <canvas id="disparityChart"></canvas>
+            </div>
+        </div>
+
+        <div id="results">
+            <h3>Exposure Statistics</h3>
+            <p id="stats-output">Select a metric and a year to see data.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Developed by Coursera Learner | Data Sources: EPA & US Census</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

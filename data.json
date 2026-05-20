@@ -1,0 +1,44 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "block1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-74.0, 40.7], [-73.9, 40.7], [-73.9, 40.8], [-74.0, 40.8], [-74.0, 40.7]]]
+      },
+      "properties": {
+        "name": "Block 1",
+        "no2_2000": 35.5,
+        "no2_2010": 28.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "block2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-73.9, 40.7], [-73.8, 40.7], [-73.8, 40.8], [-73.9, 40.8], [-73.9, 40.7]]]
+      },
+      "properties": {
+        "name": "Block 2",
+        "no2_2000": 15.2,
+        "no2_2010": 12.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "block3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-74.0, 40.6], [-73.9, 40.6], [-73.9, 40.7], [-74.0, 40.7], [-74.0, 40.6]]]
+      },
+      "properties": {
+        "name": "Block 3",
+        "no2_2000": 42.1,
+        "no2_2010": 33.5
+      }
+    }
+  ]
+}

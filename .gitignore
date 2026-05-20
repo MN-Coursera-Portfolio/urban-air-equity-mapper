@@ -1,0 +1,15 @@
+# Logs
+*.log
+
+# Workspace artifacts
+verification.py
+walkthrough_and_plan.txt
+EN_submission/
+MN_submission/
+scripts/
+staging_*/
+financial_aid_responses.txt
+
+# OS files
+.DS_Store
+Thumbs.db
